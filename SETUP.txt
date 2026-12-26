@@ -1,0 +1,8 @@
+1. Open github.com/SaimBilalCh/SaimBilalCh and choose Add file > Upload files.
+2. Drag in README.md and the assets, profile and .github folders, then commit to main.
+   (.github is hidden on Mac and Linux. Press Cmd+Shift+. or Ctrl+H to see it.)
+3. Open the Actions tab. "Update profile cards" starts by itself; wait for the green tick.
+   If it can't push: Settings > Actions > General > Workflow permissions > Read and write.
+4. Optional: delete .github/workflows/snake.yml and arcade.yml. The new README doesn't use them.
+
+SETUP.txt itself doesn't need uploading.
